@@ -1,0 +1,12 @@
+ <form [formGroup]="userForm" (ngSubmit)="submitForm()">
+      <label>Name:</label>
+      <input formControlName="name" placeholder="Enter name" />
+      <br><br>
+
+      <label>Email:</label>
+      <input formControlName="email" placeholder="Enter email" />
+      <br><br>
+
+      <button type="submit">{{ selectedUser ? 'Update' : 'Add' }}</button>
+      <button type="button" (click)="resetForm()">Clear</button>
+    </form>
